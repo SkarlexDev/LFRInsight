@@ -1,0 +1,12 @@
+## Interface: 110107
+## X-Interface: 110107
+
+## Title: LFRInsight
+## Author: Skarlex
+## Version: 0.0.1
+## Notes: Shows LFR boss kills and farm status
+## SavedVariables: lfrCollected
+
+embeds.xml
+LFRInsight.lua
+Data.lua
