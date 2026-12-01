@@ -1,0 +1,6 @@
+package-as: LFRInsight
+
+manual-changelog: CHANGELOG.md
+
+required-dependencies:
+    - 1844003-lfrgossiplib

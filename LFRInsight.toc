@@ -1,0 +1,17 @@
+## Interface: 120100, 120105
+## X-Interface: 120100, 120105
+
+## Title: LFRInsight
+## Author: Skarlex
+## Version: 1.1.0
+## Notes: Tracks LFR kills and collection. Open with /lfrinsight or /lfri.
+## RequiredDeps: LFRGossipLib
+## AddonCompartmentFunc: OpenLFRInsightWindow
+## SavedVariables: LFRInsightDB, lfrCollected
+
+embeds.xml
+LFRInsight.lua
+Data.lua
+LFRGossip.lua
+LFRScrollBar.lua
+LFRWindow.lua
