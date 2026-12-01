@@ -5,7 +5,10 @@
 	<Include file="Libs\AceAddon-3.0\AceAddon-3.0.xml" />
 	<Include file="Libs\AceConsole-3.0\AceConsole-3.0.xml" />
 	<Include file="Libs\AceEvent-3.0\AceEvent-3.0.xml" />
+<<<<<<< HEAD
 	<Include file="Libs\AceDB-3.0\AceDB-3.0.xml" />
+=======
+>>>>>>> f84619d674d5181708e4b6723fd47bf99f623929
 	<!--<Include file="Libs\AceTimer-3.0\AceTimer-3.0.xml" />-->
 	<!--<Include file="Libs\AceBucket-3.0\AceBucket-3.0.xml" />-->
 	<!--<Include file="Libs\AceHook-3.0\AceHook-3.0.xml" />-->
