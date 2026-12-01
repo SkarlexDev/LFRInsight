@@ -278,8 +278,4 @@ end
 -- Update embeds
 for target, v in pairs(AceSerializer.embeds) do
 	AceSerializer:Embed(target)
-<<<<<<< HEAD
 end
-=======
-end
->>>>>>> f84619d674d5181708e4b6723fd47bf99f623929
