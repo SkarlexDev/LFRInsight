@@ -3,7 +3,7 @@
 
 ## Title: LFRInsight
 ## Author: Skarlex
-## Version: 1.1.1
+## Version: 1.1.2
 ## Notes: Tracks LFR kills and collection. Open with /lfrinsight or /lfri.
 ## RequiredDeps: LFRGossipLib, SKLib
 ## AddonCompartmentFunc: OpenLFRInsightWindow
@@ -12,4 +12,5 @@
 LFRInsight.lua
 Data.lua
 LFRGossip.lua
+LFRArtwork.lua
 LFRWindow.lua
