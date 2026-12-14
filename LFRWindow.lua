@@ -42,13 +42,16 @@ function LFRInsight:InitDashboardLFR(page, context)
     self:CreateDashboardLabel(page, "Raid wings from the collection tracker, grouped by expansion.",
         "GameFontHighlight", { "TOPLEFT", page, "TOPLEFT", 0, -30 }, COLORS.muted)
 
-    local scroll = CreateFrame("ScrollFrame", nil, page, "ScrollFrameTemplate")
+    local scroll = CreateFrame("ScrollFrame", nil, page)
     scroll:SetPoint("TOPLEFT", page, "TOPLEFT", 0, -54)
-    scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -28, 0)
-    scroll:EnableMouseWheel(true)
+    scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -20, 0)
     local content = CreateFrame("Frame", nil, scroll)
     content:SetSize(1, 1)
     scroll:SetScrollChild(content)
+    local scrollbar = SKLib.UI:ScrollbarBuilder({
+        scrollFrame = scroll,
+        parent = page,
+    })
 
     local sections = {}
     for _, expansionName in ipairs(EXPANSION_ORDER) do
@@ -233,6 +236,7 @@ function LFRInsight:InitDashboardLFR(page, context)
 
         content:SetSize(width, math.max(yOffset, 1))
         scroll:UpdateScrollChildRect()
+        scrollbar:Update()
     end
 
     function self:RefreshLFRData()
@@ -291,7 +295,7 @@ function LFRInsight:InitDashboardLFR(page, context)
     end
 
     local function Resize(width)
-        Layout(math.max(width - 28, 1))
+        Layout(math.max(width - 20, 1))
         self:RefreshLFRData()
     end
 
