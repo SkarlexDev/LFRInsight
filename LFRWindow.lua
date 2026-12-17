@@ -42,9 +42,28 @@ function LFRInsight:InitDashboardLFR(page, context)
     self:CreateDashboardLabel(page, "Raid wings from the collection tracker, grouped by expansion.",
         "GameFontHighlight", { "TOPLEFT", page, "TOPLEFT", 0, -30 }, COLORS.muted)
 
+    -- Support footer (shared SKLib Discord support)
+    local supportAnchor = CreateFrame("Frame", nil, page)
+    supportAnchor:SetSize(1, 1)
+    supportAnchor:SetPoint("BOTTOMLEFT", page, "BOTTOMLEFT", 0, 86)
+    SKLib.Support:CreateSection({
+        parent = page,
+        anchor = supportAnchor,
+        addonTitle = "LFRInsight",
+        dialogID = "LFRINSIGHT_DISCORD_INVITE",
+        heading = "Support",
+        description = "Need help, found an issue, or want to share feedback? Join the community on Discord.",
+        headingColor = COLORS.accent,
+        descriptionColor = COLORS.muted,
+        width = math.max((context.contentWidth or 430) - 20, 200),
+        buttonWidth = 160,
+        buttonHeight = 28,
+        gap = 0,
+    })
+
     local scroll = CreateFrame("ScrollFrame", nil, page)
     scroll:SetPoint("TOPLEFT", page, "TOPLEFT", 0, -54)
-    scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -20, 0)
+    scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -20, 94)
     local content = CreateFrame("Frame", nil, scroll)
     content:SetSize(1, 1)
     scroll:SetScrollChild(content)

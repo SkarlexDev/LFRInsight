@@ -2,7 +2,7 @@
 
 ## Title: LFRInsight
 ## Author: Skarlex
-## Version: 1.1.4
+## Version: 1.1.5
 ## Notes: Tracks LFR kills and collection. Open with /lfrinsight or /lfri.
 ## RequiredDeps: LFRGossipLib, SKLib
 ## AddonCompartmentFunc: OpenLFRInsightWindow
